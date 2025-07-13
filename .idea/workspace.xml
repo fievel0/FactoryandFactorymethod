@@ -5,8 +5,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ee4267be-ef72-433d-9fa6-90c38687c55a" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/singleton/Player.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/singleton/TestSingleton.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/adapter/Enemy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/adapter/Magician.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/adapter/TestAdapter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/adapter/Warrior.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/adapter/Zombie.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/adapter/ZombieAdapter.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -25,7 +29,7 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="prototype" />
+        <entry key="$PROJECT_DIR$" value="singleton" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -42,6 +46,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Application.TestAbstractFactory.executor": "Run",
+    "Application.TestAdapter.executor": "Run",
     "Application.TestBuilder.executor": "Run",
     "Application.TestFactory.executor": "Run",
     "Application.TestFactoryMethod.executor": "Run",
@@ -49,7 +54,7 @@
     "Application.TestSingleton.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "singleton",
+    "git-widget-placeholder": "adapter",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "C:/Users/FABIAN/Desktop/pruebastienda"
   }
@@ -59,13 +64,13 @@
       <recent name="C:\Users\FABIAN\Desktop\java\Patrones\Patrones\src\main\java\org\patrones\factorymethod" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.TestSingleton">
-    <configuration name="TestAbstractFactory" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="org.patrones.abstracfactory.TestAbstractFactory" />
+  <component name="RunManager" selected="Application.TestFactoryMethod">
+    <configuration name="TestAdapter" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.patrones.adapter.TestAdapter" />
       <module name="Patrones" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="org.patrones.abstracfactory.*" />
+          <option name="PATTERN" value="org.patrones.adapter.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -127,11 +132,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.TestFactoryMethod" />
+        <item itemvalue="Application.TestAdapter" />
         <item itemvalue="Application.TestSingleton" />
         <item itemvalue="Application.TestPrototype" />
         <item itemvalue="Application.TestBuilder" />
-        <item itemvalue="Application.TestAbstractFactory" />
-        <item itemvalue="Application.TestFactoryMethod" />
       </list>
     </recent_temporary>
   </component>
