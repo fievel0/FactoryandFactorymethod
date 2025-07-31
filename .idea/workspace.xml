@@ -5,12 +5,19 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ee4267be-ef72-433d-9fa6-90c38687c55a" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/adapter/Enemy.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/adapter/Magician.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/adapter/TestAdapter.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/adapter/Warrior.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/adapter/Zombie.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/adapter/ZombieAdapter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/bridge/TestBridge.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/bridge/enemy/Archer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/bridge/enemy/Enemy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/bridge/enemy/Magician.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/bridge/enemy/Warrior.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/bridge/fighter/ArcherFighterImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/bridge/fighter/Fighter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/bridge/fighter/MagicianFighterImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/bridge/fighter/WarriorFighterImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/composite/Bag.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/composite/BaseItem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/composite/Item.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/composite/TestComposite.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -29,7 +36,7 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="singleton" />
+        <entry key="$PROJECT_DIR$" value="bridge" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -47,16 +54,18 @@
   "keyToString": {
     "Application.TestAbstractFactory.executor": "Run",
     "Application.TestAdapter.executor": "Run",
+    "Application.TestBridge.executor": "Run",
     "Application.TestBuilder.executor": "Run",
+    "Application.TestComposite.executor": "Run",
     "Application.TestFactory.executor": "Run",
     "Application.TestFactoryMethod.executor": "Run",
     "Application.TestPrototype.executor": "Run",
     "Application.TestSingleton.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "adapter",
+    "git-widget-placeholder": "composite",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/FABIAN/Desktop/pruebastienda"
+    "last_opened_file_path": "C:/Users/FABIAN/Desktop/proyectos/BairesDev-Challenge-Fabian"
   }
 }]]></component>
   <component name="RecentsManager">
@@ -64,7 +73,7 @@
       <recent name="C:\Users\FABIAN\Desktop\java\Patrones\Patrones\src\main\java\org\patrones\factorymethod" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.TestFactoryMethod">
+  <component name="RunManager" selected="Application.TestComposite">
     <configuration name="TestAdapter" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="org.patrones.adapter.TestAdapter" />
       <module name="Patrones" />
@@ -78,12 +87,25 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="TestBuilder" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="org.patrones.builder.TestBuilder" />
+    <configuration name="TestBridge" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.patrones.bridge.TestBridge" />
       <module name="Patrones" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="org.patrones.builder.*" />
+          <option name="PATTERN" value="org.patrones.bridge.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TestComposite" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.patrones.composite.TestComposite" />
+      <module name="Patrones" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.patrones.composite.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -97,19 +119,6 @@
       <extension name="coverage">
         <pattern>
           <option name="PATTERN" value="org.patrones.factorymethod.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="TestPrototype" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="org.patrones.prototype.TestPrototype" />
-      <module name="Patrones" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="org.patrones.prototype.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -132,11 +141,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.TestComposite" />
+        <item itemvalue="Application.TestBridge" />
         <item itemvalue="Application.TestFactoryMethod" />
         <item itemvalue="Application.TestAdapter" />
         <item itemvalue="Application.TestSingleton" />
-        <item itemvalue="Application.TestPrototype" />
-        <item itemvalue="Application.TestBuilder" />
       </list>
     </recent_temporary>
   </component>
