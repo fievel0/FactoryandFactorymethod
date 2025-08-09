@@ -1,4 +1,12 @@
 package org.patrones.decorator.race;
 
-public class Human {
+import org.patrones.decorator.Enemy;
+
+public class Human implements Enemy {
+
+
+    @Override
+    public void attack() {
+        System.out.println("Human attack");
+    }
 }

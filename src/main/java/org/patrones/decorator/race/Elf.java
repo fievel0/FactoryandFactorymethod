@@ -1,4 +1,12 @@
 package org.patrones.decorator.race;
 
-public class Elf {
+import org.patrones.decorator.Enemy;
+
+public class Elf implements Enemy {
+
+
+    @Override
+    public void attack() {
+        System.out.println("Elf attack");
+    }
 }

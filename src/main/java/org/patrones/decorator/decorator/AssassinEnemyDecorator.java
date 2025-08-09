@@ -1,4 +1,17 @@
 package org.patrones.decorator.decorator;
 
-public class AssassinEnemyDecorator {
+import org.patrones.decorator.Enemy;
+
+public class AssassinEnemyDecorator extends EnemyDecorator{
+
+
+    public AssassinEnemyDecorator(Enemy enemy) {
+        super(enemy);
+    }
+
+    @Override
+    public void attack() {
+        super.attack();
+        System.out.println("Assasin attack!!");
+    }
 }

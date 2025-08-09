@@ -1,4 +1,6 @@
 package org.patrones.decorator;
 
-public class Enemy {
+public interface Enemy {
+
+    void attack();
 }

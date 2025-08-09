@@ -5,20 +5,23 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ee4267be-ef72-433d-9fa6-90c38687c55a" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/bridge/TestBridge.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/bridge/enemy/Archer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/bridge/enemy/Enemy.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/bridge/enemy/Magician.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/bridge/enemy/Warrior.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/bridge/fighter/ArcherFighterImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/bridge/fighter/Fighter.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/bridge/fighter/MagicianFighterImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/bridge/fighter/WarriorFighterImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/composite/Bag.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/composite/BaseItem.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/composite/Item.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/composite/TestComposite.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/proxy/Game.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/proxy/GameImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/proxy/ProxyGameImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/proxy/Stats.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/patrones/proxy/TestProxy.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/patrones/decorator/Enemy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/patrones/decorator/Enemy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/patrones/decorator/TestDecorator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/patrones/decorator/TestDecorator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/patrones/decorator/decorator/ArcherEnemyDecorator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/patrones/decorator/decorator/ArcherEnemyDecorator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/patrones/decorator/decorator/AssassinEnemyDecorator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/patrones/decorator/decorator/AssassinEnemyDecorator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/patrones/decorator/decorator/ElfEnemyDecorator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/patrones/decorator/decorator/ElfEnemyDecorator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/patrones/decorator/decorator/EnemyDecorator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/patrones/decorator/decorator/EnemyDecorator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/patrones/decorator/decorator/MagicianEnemyDecorator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/patrones/decorator/decorator/MagicianEnemyDecorator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/patrones/decorator/decorator/WarriorEnemyDecorator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/patrones/decorator/decorator/WarriorEnemyDecorator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/patrones/decorator/race/Elf.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/patrones/decorator/race/Elf.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/patrones/decorator/race/Human.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/patrones/decorator/race/Human.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/patrones/decorator/race/Orc.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/patrones/decorator/race/Orc.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -36,7 +39,7 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="bridge" />
+        <entry key="$PROJECT_DIR$" value="decorator" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -57,13 +60,15 @@
     "Application.TestBridge.executor": "Run",
     "Application.TestBuilder.executor": "Run",
     "Application.TestComposite.executor": "Run",
+    "Application.TestDecorator.executor": "Run",
     "Application.TestFactory.executor": "Run",
     "Application.TestFactoryMethod.executor": "Run",
     "Application.TestPrototype.executor": "Run",
+    "Application.TestProxy.executor": "Run",
     "Application.TestSingleton.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "composite",
+    "git-widget-placeholder": "proxy",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "C:/Users/FABIAN/Desktop/proyectos/BairesDev-Challenge-Fabian"
   }
@@ -73,20 +78,7 @@
       <recent name="C:\Users\FABIAN\Desktop\java\Patrones\Patrones\src\main\java\org\patrones\factorymethod" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.TestComposite">
-    <configuration name="TestAdapter" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="org.patrones.adapter.TestAdapter" />
-      <module name="Patrones" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="org.patrones.adapter.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
+  <component name="RunManager" selected="Application.TestProxy">
     <configuration name="TestBridge" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="org.patrones.bridge.TestBridge" />
       <module name="Patrones" />
@@ -113,6 +105,19 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="TestDecorator" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.patrones.decorator.TestDecorator" />
+      <module name="Patrones" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.patrones.decorator.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="TestFactoryMethod" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="org.patrones.factorymethod.TestFactoryMethod" />
       <module name="Patrones" />
@@ -126,12 +131,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="TestSingleton" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="org.patrones.singleton.TestSingleton" />
+    <configuration name="TestProxy" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.patrones.proxy.TestProxy" />
       <module name="Patrones" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="org.patrones.singleton.*" />
+          <option name="PATTERN" value="org.patrones.proxy.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -141,11 +146,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.TestProxy" />
+        <item itemvalue="Application.TestDecorator" />
         <item itemvalue="Application.TestComposite" />
         <item itemvalue="Application.TestBridge" />
         <item itemvalue="Application.TestFactoryMethod" />
-        <item itemvalue="Application.TestAdapter" />
-        <item itemvalue="Application.TestSingleton" />
       </list>
     </recent_temporary>
   </component>
